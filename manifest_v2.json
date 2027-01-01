@@ -1,0 +1,29 @@
+{
+  "item": {
+    "id": "zzh-dark-tm",
+    "restype": "res_pack",
+    "name": "暗夜",
+    "description": "以灰调质感，诉说科技沉稳。成为你腕上的星空。",
+    "preview": [
+      "media/cover_1200x800.png",
+      "media/preview_1.png"
+    ],
+    "icon": "media/icon_512.png",
+    "cover": "media/cover_1200x800.png",
+    "author": [
+      {
+        "name": "Augus240609",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb9p": {
+      "version": "1.0.0",
+      "file_name": "downloads/暗夜图标包_9Pro_n67_正式稿.crpack",
+      "versionCode": 1
+    }
+  },
+  "ext": {}
+}
